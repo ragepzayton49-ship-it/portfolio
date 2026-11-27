@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cafe Aroma — Coffee House</title>
+<meta name="description" content="Cafe Aroma coffee house: espresso, Turkish coffee, lattes and fresh desserts in a cozy place.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23442507'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle'%3E%E2%98%95%3C/text%3E%3C/svg%3E">
+<style>
+  :root{--brown:#6f4e37;--brown-dark:#442507;--cream:#faf6f0;--latte:#e8dcc8;--dark:#292018;--muted:#8a7a6a;--gold:#c9a227}
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:Georgia,'Segoe UI',system-ui,serif;background:var(--cream);color:var(--dark);line-height:1.7}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 24px}
+  a{text-decoration:none;color:inherit}
+
+  header{position:sticky;top:0;z-index:50;background:rgba(41,32,24,.96);color:#fff}
+  nav{display:flex;align-items:center;justify-content:space-between;height:66px}
+  .brand{font-weight:700;font-size:1.3rem;letter-spacing:.04em}
+  .brand span{color:var(--gold)}
+  .nav-links{display:flex;gap:28px;list-style:none}
+  .nav-links a{color:#d8cfc4;font-size:.95rem}
+  .nav-links a:hover{color:var(--gold)}
+
+  .hero{background:linear-gradient(rgba(41,32,24,.82),rgba(41,32,24,.88)),radial-gradient(circle at 30% 20%,#6f4e37,#292018);color:#fff;padding:104px 0;text-align:center}
+  .hero .emoji{font-size:3.6rem}
+  .hero h1{font-size:3.1rem;margin:12px 0 12px;font-weight:700}
+  .hero h1 span{color:var(--gold)}
+  .hero p{color:#d8cfc4;max-width:460px;margin:0 auto 32px;font-size:1.08rem}
+  .btn{display:inline-block;padding:13px 34px;border-radius:999px;font-weight:700;font-size:1rem;font-family:'Segoe UI',system-ui,sans-serif}
+  .btn-gold{background:var(--gold);color:var(--dark)}
+  .btn-gold:hover{background:#b08d1e}
+
+  section{padding:72px 0}
+  .section-title{text-align:center;font-size:2rem;margin-bottom:6px}
+  .section-sub{text-align:center;color:var(--muted);margin-bottom:46px;font-family:'Segoe UI',system-ui,sans-serif;font-size:.95rem}
+
+  .menu-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:20px}
+  .drink{background:#fff;border:1px solid var(--latte);border-radius:16px;padding:28px 20px;text-align:center;transition:transform .15s,box-shadow .15s}
+  .drink:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(68,37,7,.12)}
+  .drink .emoji{font-size:2.7rem}
+  .drink h3{margin:12px 0 4px;font-size:1.08rem}
+  .drink p{color:var(--muted);font-size:.87rem;margin-bottom:12px;font-family:'Segoe UI',system-ui,sans-serif}
+  .drink .price{color:var(--brown);font-weight:700;font-size:1.05rem}
+
+  .about{background:var(--latte)}
+  .about-inner{display:flex;gap:44px;align-items:center;flex-wrap:wrap}
+  .about-inner .emoji{font-size:5rem}
+  .about-text{flex:1;min-width:260px}
+  .about-text h2{font-size:1.8rem;margin-bottom:12px}
+  .about-text p{color:#5c4c3d}
+
+  .info-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+  .info-card{background:#fff;border:1px solid var(--latte);border-radius:16px;padding:24px;text-align:center}
+  .info-card .label{font-size:.78rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-family:'Segoe UI',system-ui,sans-serif}
+  .info-card .value{font-weight:700;margin-top:4px}
+
+  footer{background:var(--dark);color:#b3a693;text-align:center;padding:26px 0;font-size:.88rem;font-family:'Segoe UI',system-ui,sans-serif}
+
+  @media (max-width:700px){
+    .nav-links{display:none}
+    .hero h1{font-size:2.2rem}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="#top">Cafe<span>Aroma</span></a>
+      <ul class="nav-links">
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#visit">Visit us</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <div class="emoji">☕</div>
+      <h1>Your daily cup of <span>calm</span></h1>
+      <p>Espresso, Turkish coffee and fresh desserts in a cozy corner of the city.</p>
+      <a class="btn btn-gold" href="#menu">See the menu</a>
+    </div>
+  </div>
+
+  <section id="menu">
+    <div class="wrap">
+      <h2 class="section-title">Our Menu</h2>
+      <p class="section-sub">Freshly ground beans, brewed your way.</p>
+      <div class="menu-grid">
+        <div class="drink"><div class="emoji">☕</div><h3>Espresso</h3><p>Single or double shot, rich and bold</p><div class="price">30 EGP</div></div>
+        <div class="drink"><div class="emoji">🍮</div><h3>Turkish Coffee</h3><p>Traditional, made on low heat. Plain or sweet</p><div class="price">25 EGP</div></div>
+        <div class="drink"><div class="emoji">🥛</div><h3>Cafe Latte</h3><p>Espresso with steamed milk and foam art</p><div class="price">45 EGP</div></div>
+        <div class="drink"><div class="emoji">🍫</div><h3>Mocha</h3><p>Espresso, chocolate and steamed milk</p><div class="price">50 EGP</div></div>
+        <div class="drink"><div class="emoji">🧊</div><h3>Iced Coffee</h3><p>Cold and refreshing, your choice of flavor</p><div class="price">45 EGP</div></div>
+        <div class="drink"><div class="emoji">🫖</div><h3>Tea Selection</h3><p>Black, green, mint or anise tea</p><div class="price">20 EGP</div></div>
+        <div class="drink"><div class="emoji">🍰</div><h3>Cheesecake</h3><p>Daily fresh, plain or with berries</p><div class="price">55 EGP</div></div>
+        <div class="drink"><div class="emoji">🥐</div><h3>Croissant</h3><p>Butter, cheese or chocolate, baked daily</p><div class="price">30 EGP</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="wrap about-inner">
+      <div class="emoji">🪴</div>
+      <div class="about-text">
+        <h2>About Cafe Aroma</h2>
+        <p>A small coffee house with a simple promise: good beans, honest brewing and a comfortable seat. Whether you're studying, meeting friends or taking a break, there's always a fresh pot on and a quiet corner waiting.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit">
+    <div class="wrap">
+      <h2 class="section-title">Visit Us</h2>
+      <p class="section-sub">Open every day, 8 AM to midnight.</p>
+      <div class="info-grid">
+        <div class="info-card"><div class="label">Call us</div><div class="value"><a href="tel:+201014538323">0101 453 8323</a></div></div>
+        <div class="info-card"><div class="label">Hours</div><div class="value">Daily · 8 AM – 12 AM</div></div>
+        <div class="info-card"><div class="label">Atmosphere</div><div class="value">Cozy · Study-friendly</div></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>© 2026 Cafe Aroma. All rights reserved.</footer>
+
+</body>
+</html>
